@@ -23,8 +23,8 @@ An interactive quiz application developed using HTML, CSS, and JavaScript.
 
 ## How to Run
 1. Clone or download this repository.
-2. Open the project folder.
-3. Open `index.html` in your browser.
+2. Open a terminal in the project folder and start a local web server (for example, run `npx http-server`).
+3. Open the localhost address printed by the server in your browser.
 
 ## Developer
 CSE Undergraduate | Java Developer Aspirant
